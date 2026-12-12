@@ -1,8 +1,8 @@
-python-zeroconf (0.154.1-1) UNRELEASED; urgency=medium
+python-zeroconf (0.154.1-1) unstable; urgency=medium
 
   * New upstream version 0.154.1
 
- -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Sat, 12 Dec 2026 21:10:52 +0900
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Sat, 12 Dec 2026 21:44:51 +0900
 
 python-zeroconf (0.154.0-1) unstable; urgency=medium
 
